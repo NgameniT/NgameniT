@@ -1,7 +1,9 @@
 # 👋 Salut, moi c’est NgameniT
 
 🎓 Développeur web en apprentissage à IEF2I 
+
 🔎 en recherche d'alternance-Developpeuse & Architecte Web junior
+
 🚀 Passionné par la création de sites et d’applications
 
 ---
