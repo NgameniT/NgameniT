@@ -2,7 +2,7 @@
 
 🎓 Développeur web en apprentissage à IEF2I 
 
-🔎 en recherche d'alternance-Developpeuse & Architecte Web junior
+👩‍💻🎨 Alternante - Developpeuse Web et créa chez CONCILIUM
 
 🚀 Passionné par la création de sites et d’applications
 
